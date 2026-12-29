@@ -1,66 +1,27 @@
-<div align="center">
-  <h2> 
-    Olá! Me chamo Emerson <img src="https://github.com/Emerson-Duarte/Emerson-Duarte/blob/main/gifs/ola.gif" align=right width="200px">
-  </h2>
-</div>
+# Emerson Duarte
 
-### 👨🏻‍💻 &nbsp;Sobre
+Desenvolvedor full stack em Porto Alegre, com foco em IA. Crio ferramentas para quem programa com agentes e produtos que têm modelos de linguagem por dentro. No trabalho, uso Ruby on Rails, React e React Native.
 
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/emerson-duarte/)](https://www.linkedin.com/in/emerson-duarte/)
+## O que construo com IA
 
+- **Brain Tools**: servidor MCP que dá ao Claude Code, ao Codex e ao Copilot a mesma memória, com projetos, decisões e skills. `MCP` `TypeScript` `Python`
+- **[Agent Notch](https://github.com/Emerson-Duarte/agent-notch-mac)**: app de macOS que usa o notch do MacBook para avisar quando um agente terminou ou precisa de você. `Swift` `Python`
+- **News Digest**: bot que lê feeds, Hacker News e GitHub Trending todo dia, escolhe o que importa e manda um resumo no Telegram. `TypeScript` `OpenAI`
+- **Examina**: organizador de exames médicos em que a IA propõe os valores lidos no documento e a pessoa confirma. Em desenvolvimento. `Rails` `Claude API`
 
-🔭 &nbsp;Eu estou atualmente trabalhando numa plataforma web muuuuiiitttto bacana S2.\
-💡 &nbsp;Eu quero explorar novas tecnologias e desenvolver coisas que possam mudar o mundo.\
-✍️ &nbsp;Viciado em assistir e praticar esportes nas horas vagas.
+## Outros produtos
 
-### ⚙️ &nbsp;GitHub Analytics
+- **[Copa360](https://www.copa360.com.br)**: hub da Copa do Mundo de 2026, com os 104 jogos, classificação, simulador do chaveamento e bolão. No ar. `Next.js` `Supabase`
+- **AgendaFácil**: agendamento online para barbearias, salões e clínicas. Em desenvolvimento. `Rails` `Next.js`
 
-<div align="center">
-  <h4> 
-    🏃 Happy Coding 🏃 
-  </h4>
-</div>
-<p align="center">
-  <a href="https://github.com/Emerson-Duarte">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Emerson-Duarte&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Emerson-Duarte&layout=compact&langs_count=8&theme=algolia"/>
-  </a>
-</p>
+O código do Agent Notch é aberto; o dos outros é privado por enquanto. Se quiser saber como algum deles funciona, é só me chamar.
 
-### 🛠 &nbsp;Tech Stack
+## Com o que trabalho
 
-Tecnologias que estou aprendendo e que já passei pela minha carreira de programador.
+- **IA:** Claude API, OpenAI API, MCP, saídas estruturadas, Claude Code
+- **Backend:** Ruby on Rails, Node.js, PostgreSQL, Redis
+- **Web e mobile:** TypeScript, React, Next.js, React Native
 
+## Contato
 
-#### ✨ Backend : <br />
-
-![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=plastic&logo=ruby)
-![RubyOnRails](https://img.shields.io/badge/-RubyOnRails-CC0000?style=plastic&logo=ruby-on-rails)
-![NodeJS](http://img.shields.io/badge/-NodeJS-05122A?style=plastic&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAMAAAAolt3jAAAAgVBMVEUzmTMzkTM0mDQslSwtlS00mzQAAAA7nTsymDIzmDMwmDAymTIzmDMzmTMzmDMzmDMzlzM0mTQzmTMzmTMzmTMzmTMzmTM0mjQ1nDUxlzEymDIzmTMzmTMzmTMzmTMzmTMwlzAzmTMzmTMzmTMzmTMzmTMzmTM0mTQzmTMzmTP///8ybrFJAAAAKXRSTlMAAAAAAAAAAAAAAA9RxlIRBjSR6/7vmzkIAyd21Nt8JwMauPwrKvlQxcV6L9IAAABUSURBVAjXY2RgZGTkYGQEUl8ZwUx2EAUSZfz0jVESSPEygMAXkIgiIyMbAwT8+v+fUeU/jAfkMzKqMjLDuX//k8ZFMwrNIjRnoDkS7AUZxqcQLwAA4+0cex8ENfMAAAAASUVORK5CYII=)
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat-square&logo=docker&logoColor=2496ed)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat-square&logo=postgresql&logoColor=0273B7)
-![MySQL](http://img.shields.io/badge/-MySQL-05122A?style=flat-square&logo=mysql&logoColor=4479A1)
-
-
-#### 🌐 Frontend : <br />
-
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
-![Material_UI](https://img.shields.io/badge/-Material_UI-black?style=flat-square&logo=material-ui)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-black?style=flat-square&logo=bootstrap)
-
-#### 🛠 OS & IDE & Tools <br />
-
-![Ubuntu](https://img.shields.io/badge/-Ubuntu-black?style=flat-square&logo=ubuntu)
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)
-![VSCode](https://img.shields.io/badge/-VSCode-05122A?style=flat&logo=visual-studio-code&logoColor=blue)
-![RubyMine](https://img.shields.io/badge/-RubyMine-CC0000?style=plastic&logo=jetbrains&logoColor=black)
-![WebStorm](https://img.shields.io/badge/WebStorm-blue?style=flat&logo=webstorm&logoColor=black)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Emerson-Duarte&theme=bear&background=000&border=30A3DC&dates=FFF)](https://git.io/streak-stats)
-
+[LinkedIn](https://www.linkedin.com/in/emerson-duarte/)
